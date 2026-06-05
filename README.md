@@ -7,7 +7,7 @@ I am the founder and lead developer of **PlateHarmony**, a next-generation AI-po
 
 ## 🥬 Featured Project: PlateHarmony
 
-**PlateHarmony** is a premium mobile experience that simplifies the complex science of nutrition. Built on the Mediterranean and Harvard Healthy Eating Plate models, it eliminates the need for stressful calorie counting.
+**PlateHarmony** is a healthy nutrition platform available on web and Android. It features a proprietary algorithm for generating personalized 7-day meal plans, automated shopping list creation, nutrition tracking, and user preference management. Built as a scalable full-stack application with a focus on practical, sustainable healthy eating based on the Harvard Healthy Eating Plate principles.
 
 ### ✨ Key Features:
 - **Smart Meal Planning:** Instantly generates balanced meal plans tailored to individual serving sizes and protein preferences.
