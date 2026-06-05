@@ -13,10 +13,9 @@ I am the founder and lead developer of **PlateHarmony**, a next-generation AI-po
 - **Smart Meal Planning:** Instantly generates balanced meal plans tailored to individual serving sizes and protein preferences.
 - **AI Nutrition Assistant:** Leverages **Google Gemini AI** to analyze meal balance, provide nutritional insights, and offer personalized daily motivation.
 - **Automated Logistics:** Streamlines life with smart, auto-generated weekly shopping lists.
-- **Global Reach:** Fully localized in English, Russian, Spanish, and German.
+- **Global Reach:** Fully localized in English, Russian, Spanish, German, French, Italian, Polish and Turkish.
 
-### 🛠 Tech Stack:
-- **Mobile:** Android (Kotlin, Jetpack Compose, Material 3)
+### 🛠 Tech Stack:- **Mobile:** Android (Kotlin, Jetpack Compose, Material 3)
 - **Intelligence:** Google Gemini Pro API (LLM Integration)
 - **Backend:** Firebase (Authentication, Firestore, Cloud Functions)
 - **Infrastructure:** Modern MVVM Architecture with Clean Architecture principles.
